@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>FocusTube</title>
+</head>
+<body>
+  <div class="header">
+    <div class="header-top">
+      <h1>FocusTube</h1>
+      <button id="theme-toggle" title="Toggle theme">🌙</button>
+    </div>
+    <p class="tagline">Block distractions. Stay focused.</p>
+  </div>
+
+  <!-- Settings -->
+  <div class="settings">
+    <div class="setting-row">
+      <span class="setting-label">Blocking Mode</span>
+      <div class="toggle-group">
+        <button id="mode-hide" class="toggle-btn active" data-mode="hide">Hide</button>
+        <button id="mode-blur" class="toggle-btn" data-mode="blur">Blur</button>
+      </div>
+    </div>
+    <div class="setting-row">
+      <label class="checkbox-label">
+        <input type="checkbox" id="block-shorts">
+        <span class="checkmark"></span>
+        Block Shorts shelf
+      </label>
+    </div>
+  </div>
+
+  <!-- Input -->
+  <div class="input-section">
+    <div class="tabs">
+      <button id="tab-channels" class="tab active" data-tab="channels">Channels</button>
+      <button id="tab-keywords" class="tab" data-tab="keywords">Keywords</button>
+    </div>
+    <div class="input-row">
+      <input type="text" id="input-field" placeholder="Add channel name..." spellcheck="false" maxlength="100">
+      <button id="add-btn" title="Add to blocklist">+</button>
+    </div>
+  </div>
+
+  <!-- Blocklist -->
+  <div class="list-section">
+    <div id="list-container">
+      <p class="empty-msg">No blocked items yet.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span id="stats"></span>
+  </div>
+
+  <div class="credit">
+    Made by <a href="https://github.com/DrunkTrader" target="_blank" rel="noopener noreferrer">@DrunkTrader</a>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
